@@ -1,0 +1,688 @@
+
+@media screen and (max-width: 1199px) {
+    .wrapper {
+      padding-left: 3%;
+      padding-right: 3%;
+  }
+  .product-section .product-box .product-content {
+    font-size: 2.533vw;
+    font-family: 'Poppins-Regular';
+  }
+  .common-content p {
+    font-size: 1.842vw;
+    
+  }
+  .common-heading h1, .common-heading h2, .common-heading h3 {
+     font-size: 3.5vw;
+   
+  }
+  .theme-btn a {
+    font-size: 1.938vw;
+     padding: 0.625vw 1.25vw;
+    border: solid 0.052vw #000;
+    border-radius: 2.563vw;
+   
+  }
+  .theme-btn .theme-red{
+    font-size: 1.938vw;
+     padding: 0.625vw 1.25vw;
+    border: solid 0.052vw #000;
+    border-radius: 2.563vw;
+  }
+  .product-section .product-box .product-content {
+    font-size: 1.833vw;
+    
+  }
+  .reach-section .img-bg .reach-box {
+   
+    width: 80%;
+  }
+  .brand-section .brand-box {
+    width: 25%;
+   
+  }
+  .blog-section span {
+     font-size: 1.833vw;
+   
+  }
+  /* .blog-section .blog-row {
+     gap: 3.167vw;
+  } */
+  .sinks-img .sinks-content p {
+     font-size: 1.833vw;
+   
+  }
+  .clients-section .clients-box {
+    padding: 2vw 1.083vw;
+  }
+  
+  .faucets-section .basin-slider-content h3 {
+     font-size: 1.833vw;
+   
+  }
+  .theme-btn svg {
+    width: 5.604vw;
+  }
+  .seo-section {
+    padding-bottom: 5.604vw;
+  }
+  .bowl-section .tab-menu li a {
+     font-size: 1.85vw;
+  
+}
+.unique-section .unique-box .unique-img {
+  width: 6.604vw;
+  height: 6.604vw;
+}
+.common-heading h4, .common-heading h5 {
+  font-size: 2.25vw;
+}
+.unique-section .unique-row {
+  flex-wrap: wrap;
+}
+.unique-section .unique-box {
+   width: 48%;
+  
+}
+.finish-section .finish-left {
+  width: 70.667vw;
+}
+.finish-section .slick-slide:nth-child(odd) {
+  height: 28.229vw;
+}
+.finish-section .slick-slide:nth-child(odd) .finish-box .finish-img img {
+  height: 28.229vw;
+  width: 100%;
+}
+.accordion-list li h4:after {
+   width: 0.256vw;
+  height: 1.585vw;
+  top: 16%;
+  
+}
+.accordion-list li h4::before{
+  width: 0.256vw;
+  height: 1.585vw;
+  top: 16%;
+}
+.banner_breadcrumb {
+  gap: 2.615vw;
+   
+}
+.banner_breadcrumb li::before {
+   border-width: 0 0.156vw 0.156vw 0;
+  right: -1.729vw;
+  top: 39%;
+  width: 0.917vw;
+  height: 0.917vw;
+  
+}
+.quartz-section .quartz-box {
+  padding-bottom: 37.042vw;
+}
+.banner_breadcrumb li a {
+  font-size: 1.833vw;
+   
+}
+.quartz-section .slick-track {
+  margin-left: 31.833vw;
+}
+.quartz-section {
+  padding: 4.646vw 0vw;
+  padding-bottom: 7.666vw;
+}
+.related-section .related-row {
+  flex-direction: column;
+}
+.related-section .related-box{
+  width: 100%;
+}
+.related-section .related-content td, th {
+  padding: 1.625vw;
+  border: 0.052vw solid #3c3b3b;
+  font-size: 1.833vw;
+}
+.related-section .related-box-row {
+  justify-content: center;
+}
+.related-section .page-numbers {
+   gap: 2.042vw;
+  
+}
+.pagination-box li a {
+   width: 4.083vw;
+  height: 4.083vw;
+  
+}
+ .pagination-box li .page-numbers{
+  width: 4.083vw;
+  height: 4.083vw;
+  font-size: 2.042vw;
+}
+.pagination-box {
+  margin-top: 6.125vw;
+}
+.catalogue-section .catalogue-left {
+   gap: 1.573vw;
+  
+}
+.catalogue-section .catalogue-left .theme-btn {
+  display: inline-flex;
+}
+.blog-section .blog-menu li a {
+    font-size: 1.95vw;
+ 
+}
+.get-section .get-left ul li a{
+  font-size: 1.742vw;
+}
+.get-section .get-left ul li a span {
+  width: 12.99vw;
+  
+}
+.get-section .get-left ul li .bor-left {
+  width: 35%;
+  
+}
+.get-section .get-right .form-group .form-btn-primary {
+   font-size: 2.042vw;
+}
+.get-section .get-right .form-group input {
+  width: 100%;
+  height: 4.544vw;
+  border: 0.052vw solid #CACACA;
+   font-size: 1.442vw;
+  
+}
+.get-section .get-right .form-group textarea{
+  font-size: 1.442vw;
+}
+.get-section .get-right form {
+   gap: 1.833vw;
+}
+  }
+   
+  
+  @media screen and (max-width: 991px) {
+  .product-section .product-box .product-img {
+    width: 15.333vw;
+    height: 15.333vw;
+   
+    
+  }
+  .product-section .product-box .product-content {
+    font-size: 2.833vw;
+  }
+  
+  .product-section .slick-arrow {
+    width: 7.865vw;
+    height: 7.865vw;
+    font-size: 3.823vw;
+    
+}
+  .seo-section {
+    background: #F8F8F8;
+    padding: 4.083vw 0vw 5.083vw 0vw;
+  }
+  .common-content p {
+    font-size: 1.842vw;
+  }
+  .reach-section .img-bg img {
+    width: 100%;
+    min-height: 40.625vw;
+  }
+ 
+.finish-section .finish-box {
+  padding: 0px 2.542vw;
+  gap: 1.781vw;
+}
+.common-heading h4, .common-heading h5 {
+  font-size: 3.25vw;
+}
+.sink-slider-box .sink-slider-img .sink-slider-content {
+   background: linear-gradient(0deg, rgba(255,255,255,1) 29%, rgba(255,255,255,0.4009978991596639) 64%, rgba(255,255,255,0) 100%);
+}
+.sink_types_section .slick-arrow {
+  width: 4.865vw;
+  height: 4.865vw;
+  font-size: 3.823vw;
+}
+.finish-section .paginator-center ul li {
+  width: 4.865vw;
+    height: 4.865vw;
+    font-size: 3.823vw;
+}
+.bowl-section .tab-menu li a {
+  font-size: 2.85vw;
+}
+ 
+.bowl-section .tab-menu ul {
+ 
+  width: 98%;
+  flex-wrap: wrap;
+  gap: 1.927vw 5.927vw;
+  justify-content: flex-start;
+}
+ 
+.finish-section .slick-slide:nth-child(odd) .finish-box .finish-img img {
+  height: 40.229vw;
+  width: 100%;
+}
+.finish-section .slick-track {
+  left: -0.938vw;
+}
+.quartz-section .slick-arrow{
+ width: 4.865vw;
+    height: 4.865vw;
+    font-size: 3.823vw;
+}
+.blog-section .blog-menu li a {
+  font-size: 2.85vw;
+}
+.blog-section .blog-menu ul {
+  white-space: nowrap;
+  overflow-x: scroll;
+  overflow-y: hidden;
+  flex-wrap: nowrap;
+  padding-bottom: 3.042vw;
+  justify-content: normal;
+  gap: 5.927vw;
+  
+}
+
+.bowl-section .tab-menu ul {
+  white-space: nowrap;
+  overflow-x: scroll;
+  overflow-y: hidden;
+  flex-wrap: nowrap;
+  padding-bottom: 3.042vw;
+  justify-content: normal;
+  gap: 5.927vw;
+}
+
+ 
+ 
+
+ 
+
+  }
+  
+  
+  @media screen and (max-width: 767px) {
+    .home_banner_section img {
+      height: 70vh;
+  }
+    .wrapper{
+      padding-left: 3.813vw;
+      padding-right: 3.813vw;
+    }
+    .sink_types_section .wrapper{
+      padding-right: 3.813vw; 
+    }
+  .sinks-section .sinks-row {
+    flex-direction: column;
+    gap: 0px;
+  }
+  .sinks-section .sinks-box {
+    width: 100%;
+    gap: 0px;
+  }
+  .sinks-section .sinks-box .sinks-img {
+   
+    width: 100%;
+  }
+  .sinks-section  .sinks-box3 {
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 5.563vw;
+  }
+  .sinks-section .sinks-box3 .theme-btn {
+    width: 100%;
+    text-align: center;
+    margin-top: 0.938vw;
+  }
+  .faucets-section .faucets-row {
+    flex-direction: column;
+  }
+  .faucets-section .faucets-left{
+    width: 100%;
+  }
+  .faucets-section .faucets-right{
+    width: 100%;
+  }
+  .faucets-section .slick-dots button {
+     width: 1.781vw;
+    height: 1.781vw;
+  }
+  .faucets-left .faucets-left-img {
+    padding-left: 0%;
+    position: relative;
+  }
+   
+  .faucets-section .faucets-left .faucets-left-content {
+    width: 95%;
+    position: static;
+    margin: 0 auto;
+    transform: translate(0%, -10%);
+    padding: 1.563vw;
+  }
+   
+  .common-heading h1, .common-heading h2, .common-heading h3 {
+    font-size: 5.3vw;
+}
+  .product-section .product-box .product-content {
+    font-size: 4.833vw;
+  }
+  .top-content{
+    width: 90%;
+  }
+  .common-content p {
+    font-size: 3.842vw;
+  }
+  .faucets-section .basin-slider-content h3 {
+    font-size: 4.833vw;
+  }
+  .theme-btn a {
+    font-size: 3.938vw;
+    padding: 1.625vw 4.25vw;
+    border: solid 0.52vw #000;
+    border-radius: 2.563vw;
+  }
+
+  .theme-btn .theme-red {
+    font-size: 3.938vw;
+    padding: 1.625vw 4.25vw;
+    border: solid 0.52vw #000;
+    border-radius: 2.563vw;
+  }
+  .more-section .more-row {
+     flex-direction: column;
+  }
+  .basins-section .basins-left{
+    width: 100%;
+  }
+  .more-section .more-left{
+    width: 100%;
+  }
+  .more-section .more-right{
+    width: 100%;
+  }
+  .catalogue-section .catalogue-row {
+    flex-direction: column-reverse;
+    gap: 6.302vw;
+}
+.catalogue-section {
+  padding-bottom: 10.167vw;
+}
+.unique-section .unique-row {
+   gap: 5.083vw;
+}
+  .catalogue-section .catalogue-left{
+    width: 100%;
+  }
+  .catalogue-section .catalogue-rigth{
+    width: 100%;
+  }
+  .more-section .more-left-row {
+     flex-direction: column-reverse;
+    
+  }
+  .more-section .more-left-box-row {
+    flex-direction: column-reverse;
+    gap: 7.604vw 0px;
+  }
+  .more-section .more-row {
+   
+    gap: 7.823vw;
+  }
+  .more-section .more-left-box-img{
+    width: 100%;
+  }
+  .more-section .more-left-box-img {
+     text-align: center;
+  }
+  .catalogue-section p {
+    margin-bottom: 4.563vw
+  }
+  .basins-section .basins-row {
+    flex-direction: column-reverse;
+  }
+  .basins-left .basins-left-row {
+    flex-direction: column-reverse;
+    position: static;
+    transform: inherit;
+  }
+  .basins-section .basins-right{
+    width: 100%;
+  }
+  .reach-section .img-bg img {
+    height: 68.042vw;
+  }
+  .brand-section .brand-row {
+     flex-wrap: wrap;
+     gap: 7.604vw 2.604vw;
+  }
+  .brand-section .brand-box {
+    width: 48%;
+  }
+  .blog-section span {
+    font-size: 4.833vw;
+  }
+  .faucets-section {
+     padding: 7.167vw 0vw;
+    
+  }
+  .faucets-section .faucets-right .theme-btn {
+     margin-top: 8.823vw;
+  }
+  .sinks-img .sinks-content p {
+    font-size: 3.833vw;
+  }
+  .sinks-section {
+    padding-bottom: 7.865vw;
+  }
+  .basins-left-top .theme-btn {
+    text-align: center;
+  }
+  .basins-section {
+     padding: 5.167vw 0vw;
+     padding-bottom: 9.604vw;
+    
+  }
+  .basins-left .basins-left-row {
+     gap: 8.125vw;
+     right: inherit;
+    
+    transform: inherit
+  }
+  .blog-section {
+     padding: 6.167vw 0vw;
+     padding-bottom: 8.646vw;
+     
+  }
+  .reach-section .img-bg .reach-box{
+    width: 95%;
+  }
+  .reach-section .theme-btn {
+    margin-top: 8.875vw;
+  }
+  .footer-services .footer-services-list {
+    gap: 2.129vw;
+    flex-wrap: nowrap;
+  }
+  .home_banner_section .banner_content h1 {
+    font-size: 7.167vw;
+  }
+  .sink_types_section .slick-prev {
+    right: 0;
+    
+}
+ 
+.sink_types_section .slick-arrow {
+  width: 11.865vw;
+  height: 11.865vw;
+  font-size: 5.823vw;
+  text-align: center;
+  padding: 0px;
+}
+.unique-section .unique-box .unique-img {
+  width: 10.604vw;
+  height: 12.604vw;
+}
+.common-heading h4, .common-heading h5 {
+  font-size: 4.25vw;
+}
+ 
+.unique-section .unique-box {
+  padding: 3.042vw;
+  width: 100%;
+}
+.bowl-section .tab-bowl-row {
+   flex-direction: column;
+}
+.bowl-section .tab-bowl-left{
+  width: 100%;
+}
+.bowl-section .tab-bowl-right{
+  width: 100%;
+}
+.bowl-section .tab-bowl-right .tab-bowl-content {
+    gap: 5.302vw;
+}
+.bowl-section {
+  padding: 6.646vw 0px;
+ 
+}
+.finish-section .finish-left{
+  width: 100%;
+}
+.finish-section .paginator-center {
+  position: static;
+  width: 23%;
+  right: 3.646vw;
+  top: inherit;
+  margin: 0 auto;
+}
+.accordion-list li h4::before {
+  width: 0.256vw;
+  height: 3.585vw;
+  top: 16%;
+}
+.accordion-list li h4:after {
+  width: 0.256vw;
+  height: 3.585vw;
+  top: 16%;
+}
+.bowl-section .tab-menu li a {
+  font-size: 3.85vw;
+}
+.bowl-section .tab-menu ul {
+  overflow-x: scroll;
+  width: 100%;
+   flex-wrap: nowrap;
+  gap: 1.927vw 2.927vw;
+  justify-content: flex-start;
+  padding-bottom: 0.833vw;
+  gap: 5.927vw;
+}
+.unique-section {
+  padding-bottom: 6.646vw;
+}
+.banner_breadcrumb {
+    gap: 7.615vw;
+     
+}
+.banner_breadcrumb li::before {
+  right: -4.885vw;
+  top: 35%;
+  width: 2.417vw;
+  height: 2.417vw;
+  border-width: 0 0.356vw 0.356vw 0;
+}
+.brand-section .brand-box .brand-img {
+   width: 20.607vw;
+  height: 20.607vw;
+  border-radius: 11.333vw;
+ padding: 3.661vw 3.636vw 3.624vw 3.648vw;
+}
+.quartz-section .slick-track {
+  margin-left: -26.167vw;
+}
+.related-section .related-box-row {
+  flex-direction: column;
+}
+.related-section .related-content td, th {
+  padding: 2.625vw;
+   font-size: 3.833vw;
+}
+.related-section .related-row {
+   gap: 8.604vw;
+ 
+}
+.related-section .related-box-row {
+   gap: 5.083vw;
+   
+}
+.banner_breadcrumb li a {
+  font-size: 4.833vw;
+}
+.pagination-box li .page-numbers {
+  width: 8.083vw;
+  height: 8.083vw;
+  font-size: 4.042vw;
+}
+
+.quartz-section .slick-arrow{
+width: 8.865vw;
+height: 8.865vw;
+font-size: 6.823vw;
+padding: 0;
+}
+.blog-section01 .blog-box{
+  width: 100%;
+}
+.blog-section01 .blog-row {
+  gap: 8.604vw;
+  
+}
+.blog-section .blog-menu li a {
+  font-size: 4.85vw;
+}
+.blog-individual .individual-img{
+  width: 100%;
+}
+.get-section .get-row {
+   gap: 2.083vw;
+  flex-direction: column;
+}
+.get-section .get-right .form-group .form-btn-primary {
+  font-size: 4.042vw;
+}
+.get-section .get-left, .get-section .get-right{
+  width: 100%;
+}
+ 
+.get-section .get-left ul li a {
+  font-size: 3.742vw;
+}
+.get-section .get-left ul {
+   gap: 3.042vw;
+}
+.get-section .get-left ul li a span {
+  width: 21.99vw;
+}
+.get-section .get-right .form-group input {
+  width: 100%;
+  height: 7.544vw;
+  border: 0.052vw solid #CACACA;
+ 
+  font-size: 3.042vw;
+ 
+}
+.get-section .get-right .form-group textarea{
+  font-size: 3.042vw;
+}
+.get-section .get-right form {
+  gap: 2.833vw;
+}
+  }
